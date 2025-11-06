@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Color Scheme: Sunset Sky</title>
+    <style>
+        table {
+            border-collapse: collapse;
+            width: 80%;
+            margin: 20px auto;
+            text-align: center;
+            font-family: Arial, sans-serif;
+        }
+        th {
+            font-size: 24px;
+            font-style: italic;
+            font-weight: bold;
+            padding: 10px;
+        }
+        td {
+            padding: 15px;
+            color: white;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<table border="1">
+    <tr>
+        <th colspan="4" style="background-color: #FF7E5F; color: white;">Sunset Sky</th>
+    </tr>
+    <tr>
+        <td style="background-color: #FF4500;">Fiery Orange</td>
+        <td style="background-color: #FF8C00;">Golden Amber</td>
+        <td style="background-color: #FF69B4;">Pink Glow</td>
+        <td style="background-color: #1E90FF;">Twilight Blue</td>
+    </tr>
+    <tr>
+        <td>#FF4500</td>
+        <td>#FF8C00</td>
+        <td>#FF69B4</td>
+        <td>#1E90FF</td>
+    </tr>
+    <tr>
+        <td>rgb(255, 69, 0)</td>
+        <td>rgb(255, 140, 0)</td>
+        <td>rgb(255, 105, 180)</td>
+        <td>rgb(30, 144, 255)</td>
+    </tr>
+    <tr>
+        <td>hsl(16, 100%, 50%)</td>
+        <td>hsl(33, 100%, 50%)</td>
+        <td>hsl(330, 100%, 70%)</td>
+        <td>hsl(210, 100%, 56%)</td>
+    </tr>
+</table>
+
+</body>
+</html>
